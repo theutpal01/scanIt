@@ -36,10 +36,9 @@ export default function About() {
           Smart Security for Modern Web Applications
         </h2>
         <p className="flex-1 font-worksans text-text-3 md:text-lg lg:text-xl">
-          This project is built with the belief that understanding web
-          application security should be simple, accessible, and
-          automated—whether you are an individual developer, a student, or part
-          of a growing engineering team.
+          This project is built with the belief that understanding web application security should
+          be simple, accessible, and automated—whether you are an individual developer, a student,
+          or part of a growing engineering team.
         </p>
       </div>
 
@@ -47,7 +46,8 @@ export default function About() {
         {features.map((feature, index) => (
           <div
             className={`flex flex-1 flex-col justify-center gap-4 border-b-2 border-text py-10 text-text md:px-6 lg:gap-8 lg:border-b-0 lg:border-r-2`}
-            key={index}>
+            key={index}
+          >
             <div className="flex items-center gap-4 lg:flex-col lg:items-start lg:justify-center lg:gap-8">
               <Image
                 src={feature.icon}
@@ -56,9 +56,7 @@ export default function About() {
                 width={50}
                 height={50}
               />
-              <h3 className="font-nunito text-3xl md:text-5xl">
-                {feature.title}
-              </h3>
+              <h3 className="font-nunito text-3xl md:text-5xl">{feature.title}</h3>
             </div>
             <h4 className="text-xl md:text-3xl">{feature.subheading}</h4>
             <p className="md:text-xl">{feature.description}</p>
@@ -72,10 +70,9 @@ export default function About() {
             A structured security analysis built for developers
           </h2>
           <p>
-            This platform follows a systematic approach to web security
-            analysis—focusing on dependency visibility, vulnerability detection,
-            and configuration awareness. Each scan is designed to provide
-            meaningful insights rather than raw data.
+            This platform follows a systematic approach to web security analysis—focusing on
+            dependency visibility, vulnerability detection, and configuration awareness. Each scan
+            is designed to provide meaningful insights rather than raw data.
           </p>
           <Button className="claymorph-btn w-fit rounded-full bg-primary p-6 font-nunito text-lg">
             Learn More

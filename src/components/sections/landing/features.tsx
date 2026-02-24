@@ -10,7 +10,8 @@ export default function Features() {
       <Header
         heading="Features"
         title="Comprehensive security analysis for modern web applications."
-        content="Analyze websites and GitHub repositories to detect dependencies, vulnerabilities, and security risks.">
+        content="Analyze websites and GitHub repositories to detect dependencies, vulnerabilities, and security risks."
+      >
         <Button className="mt-4 w-fit rounded-full bg-background-3 p-6 text-lg text-text-2 shadow-md shadow-background-3 transition-transform duration-100">
           Run a Security Scan
         </Button>
